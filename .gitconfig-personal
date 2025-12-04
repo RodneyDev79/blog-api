@@ -1,0 +1,6 @@
+[user]
+    name = Rodney Camp
+    email = iron7267@icloud.com
+
+[includeIf "gitdir:~/PersonalProjects/"]
+    path = ~/.gitconfig-personal
